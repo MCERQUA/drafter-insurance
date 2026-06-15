@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NEXT_DISABLE_TURBOPACK = "1"
+  NODE_VERSION = "18"
+
+[context.production.environment]
+  NEXT_DISABLE_TURBOPACK = "1"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

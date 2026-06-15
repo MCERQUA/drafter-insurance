@@ -1,0 +1,16 @@
+{
+  "project": "drafter-insurance",
+  "client": "contractors-choice-agency",
+  "created": "2026-05-27T23:18:00Z",
+  "phases": {
+    "business-profile": { "status": "in_progress", "files": 0 },
+    "keyword-research": { "status": "not_started", "files": 0 },
+    "competitor-analysis": { "status": "not_started", "files": 0 },
+    "content-strategy": { "status": "not_started", "files": 0 },
+    "topical-map": { "status": "not_started", "files": 0 },
+    "local-seo": { "status": "not_started", "files": 0 },
+    "conversion-patterns": { "status": "not_started", "files": 0 },
+    "design-plan": { "status": "not_started", "files": 0 },
+    "content-writing": { "status": "not_started", "files": 0 }
+  }
+}
